@@ -50,7 +50,7 @@ const projects = [
     className: 'theatre',
     mark: 'ETHIOPIUS',
     status: 'In progress',
-    github: null
+    github: 'https://github.com/Yousab1/ethiopius-theatre'
   }
 ];
 
